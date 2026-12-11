@@ -1,6 +1,6 @@
 module github.com/pilinux/gorest
 
-go 1.20
+go 1.23
 
 require (
 	github.com/flosch/pongo2/v6 v6.0.0
@@ -10,7 +10,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/joho/godotenv v1.5.1
 	github.com/mediocregopher/radix/v4 v4.1.4
-	github.com/mrz1836/postmark v1.6.5
+	github.com/mrz1836/postmark v1.9.6
 	github.com/pilinux/argon2 v0.16.0
 	github.com/pilinux/crypt v0.0.11
 	github.com/pilinux/libgo v0.0.5
